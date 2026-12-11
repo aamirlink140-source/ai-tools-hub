@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover useful AI tools for productivity, creativity and business.">
+  <title>AI Tools Hub | Discover AI</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1020;
+      color: #f8fafc;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #263047;
+    }
+    .logo { font-size: 24px; font-weight: bold; color: #8b9cff; }
+    nav a { color: white; text-decoration: none; margin-left: 20px; }
+    .hero { text-align: center; padding: 85px 20px 55px; }
+    .hero h1 { font-size: clamp(36px, 6vw, 58px); margin-bottom: 15px; }
+    .hero p { color: #b7c1d6; font-size: 18px; }
+    .search {
+      margin: 28px auto;
+      max-width: 520px;
+      display: flex;
+      gap: 10px;
+    }
+    input {
+      flex: 1; min-width: 0; padding: 15px;
+      border-radius: 10px; border: 1px solid #39445f;
+      background: #151d32; color: white;
+    }
+    .section { padding: 30px 8% 70px; }
+    .section h2 { margin-bottom: 25px; }
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+    .tool {
+      background: #151d32;
+      border: 1px solid #293651;
+      border-radius: 15px;
+      padding: 24px;
+    }
+    .tool h3 { margin-top: 0; }
+    .tool p { color: #b7c1d6; line-height: 1.5; }
+    .tool a {
+      display: inline-block; margin-top: 10px;
+      color: #a5b4fc; text-decoration: none; font-weight: bold;
+    }
+    footer { text-align: center; padding: 28px; color: #9aa8c1; border-top: 1px solid #263047; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">✦ AI Tools Hub</div>
+    <nav><a href="#tools">Explore Tools</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>Discover the Power of AI</h1>
+    <p>Find helpful AI tools for creativity, productivity and business.</p>
+    <div class="search">
+      <input id="search" type="search" placeholder="Search AI tools...">
+    </div>
+  </section>
+
+  <main class="section" id="tools">
+    <h2>Explore AI Tools</h2>
+    <div class="tools" id="toolList">
+      <article class="tool">
+        <h3>ChatGPT</h3>
+        <p>Get help with writing, ideas, learning and everyday tasks.</p>
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">Visit website →</a>
+      </article>
+      <article class="tool">
+        <h3>Canva AI</h3>
+        <p>Create designs and visual content with AI-powered features.</p>
+        <a href="https://www.canva.com/" target="_blank" rel="noopener">Visit website →</a>
+      </article>
+      <article class="tool">
+        <h3>Google Gemini</h3>
+        <p>Explore an AI assistant for questions, ideas and tasks.</p>
+        <a href="https://gemini.google.com/" target="_blank" rel="noopener">Visit website →</a>
+      </article>
+      <article class="tool">
+        <h3>Perplexity</h3>
+        <p>Research topics and explore answers with linked sources.</p>
+        <a href="https://www.perplexity.ai/" target="_blank" rel="noopener">Visit website →</a>
+      </article>
+      <article class="tool">
+        <h3>Hugging Face</h3>
+        <p>Discover open-source AI models and community projects.</p>
+        <a href="https://huggingface.co/" target="_blank" rel="noopener">Visit website →</a>
+      </article>
+      <article class="tool">
+        <h3>Microsoft Copilot</h3>
+        <p>Explore an AI assistant for everyday productivity.</p>
+        <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Visit website →</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>© 2026 AI Tools Hub. Built to help everyone discover AI.</footer>
+
+  <script>
+    document.getElementById("search").addEventListener("input", function () {
+      const query = this.value.toLowerCase();
+      document.querySelectorAll(".tool").forEach(function (tool) {
+        tool.style.display = tool.innerText.toLowerCase().includes(query)
+          ? "" : "none";
+      });
+    });
+  </script>
+</body>
+</html>

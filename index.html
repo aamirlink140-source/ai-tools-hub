@@ -135,5 +135,22 @@ filterTools();
 });
 });
 </script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const search = document.querySelector('input[type="search"], input[placeholder*="Search"], input[type="text"]');
+    const tools = document.querySelectorAll(".tool-card");
+
+    if (!search) return;
+
+    search.addEventListener("input", function () {
+        const query = search.value.toLowerCase().trim();
+
+        tools.forEach(function (tool) {
+            const text = tool.innerText.toLowerCase();
+            tool.style.display = text.includes(query) ? "" : "none";
+        });
+    });
+});
+</script>
 </body>
 </html>

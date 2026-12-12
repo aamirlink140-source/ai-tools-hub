@@ -1,126 +1,139 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover useful AI tools for productivity, creativity and business.">
-  <title>AI Tools Hub | Discover AI</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0b1020;
-      color: #f8fafc;
-    }
-    header {
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #263047;
-    }
-    .logo { font-size: 24px; font-weight: bold; color: #8b9cff; }
-    nav a { color: white; text-decoration: none; margin-left: 20px; }
-    .hero { text-align: center; padding: 85px 20px 55px; }
-    .hero h1 { font-size: clamp(36px, 6vw, 58px); margin-bottom: 15px; }
-    .hero p { color: #b7c1d6; font-size: 18px; }
-    .search {
-      margin: 28px auto;
-      max-width: 520px;
-      display: flex;
-      gap: 10px;
-    }
-    input {
-      flex: 1; min-width: 0; padding: 15px;
-      border-radius: 10px; border: 1px solid #39445f;
-      background: #151d32; color: white;
-    }
-    .section { padding: 30px 8% 70px; }
-    .section h2 { margin-bottom: 25px; }
-    .tools {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 20px;
-    }
-    .tool {
-      background: #151d32;
-      border: 1px solid #293651;
-      border-radius: 15px;
-      padding: 24px;
-    }
-    .tool h3 { margin-top: 0; }
-    .tool p { color: #b7c1d6; line-height: 1.5; }
-    .tool a {
-      display: inline-block; margin-top: 10px;
-      color: #a5b4fc; text-decoration: none; font-weight: bold;
-    }
-    footer { text-align: center; padding: 28px; color: #9aa8c1; border-top: 1px solid #263047; }
-  </style>
-<haed></style>
-<meta name="google-site-verification" content="jM0HeHIatCDutRPBC2iI8-IbTink0J3D516QN3elKqk" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Tools Hub - Discover the Best AI Tools</title>
+<meta name="description" content="Discover 20 useful AI tools for writing, design, productivity, research, coding and creativity.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aamirlink140-source.github.io/ai-tools-hub/">
+
+<meta name="google-site-verification" content="jM0HeHIatCDutRPBC2iI8-IbTink0J3D516QN3elKqk">
+
+<meta property="og:title" content="AI Tools Hub">
+<meta property="og:description" content="Discover helpful AI tools for creativity, productivity and business.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aamirlink140-source.github.io/ai-tools-hub/">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b1020;color:#fff}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#111a30}
+.logo{font-size:23px;font-weight:bold;color:#71d8ff}
+nav a{color:white;text-decoration:none;margin-left:18px}
+.hero{text-align:center;padding:65px 20px 35px}
+.hero h1{font-size:42px;margin-bottom:12px}
+.hero p{color:#b8c5dc;font-size:17px}
+.search{width:min(600px,90%);padding:16px;border:1px solid #354461;border-radius:12px;background:#17233d;color:white;font-size:16px;margin-top:20px}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:20px}
+.filters button{padding:10px 17px;border:1px solid #43516e;border-radius:20px;background:#17233d;color:white;cursor:pointer}
+.filters button:hover,.filters button.active{background:#087eae}
+.grid{max-width:1150px;margin:15px auto 60px;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#151f36;border:1px solid #293955;border-radius:15px;padding:22px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#43c5ef}
+.card h2{font-size:20px}
+.card p{color:#bac7db;line-height:1.5;min-height:48px}
+.card a{color:#6bd5ff;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:30px;background:#111a30;color:#aab8ce}
+footer a{color:#70d8ff}
+</style>
 </head>
+
 <body>
-  <header>
-    <div class="logo">✦ AI Tools Hub</div>
-    <nav><a href="#tools">Explore Tools</a></nav>
-  </header>
+<header>
+<div class="logo">✦ AI Tools Hub</div>
+<nav><a href="#tools">Explore Tools</a></nav>
+</header>
 
-  <section class="hero">
-    <h1>Discover the Power of AI</h1>
-    <p>Find helpful AI tools for creativity, productivity and business.</p>
-    <div class="search">
-      <input id="search" type="search" placeholder="Search AI tools...">
-    </div>
-  </section>
+<section class="hero">
+<h1>Discover the Power of AI</h1>
+<p>Explore helpful AI tools for creativity, productivity, learning and business.</p>
+<input class="search" id="search" type="search" placeholder="Search AI tools...">
+</section>
 
-  <main class="section" id="tools">
-    <h2>Explore AI Tools</h2>
-    <div class="tools" id="toolList">
-      <article class="tool">
-        <h3>ChatGPT</h3>
-        <p>Get help with writing, ideas, learning and everyday tasks.</p>
-        <a href="https://chatgpt.com/" target="_blank" rel="noopener">Visit website →</a>
-      </article>
-      <article class="tool">
-        <h3>Canva AI</h3>
-        <p>Create designs and visual content with AI-powered features.</p>
-        <a href="https://www.canva.com/" target="_blank" rel="noopener">Visit website →</a>
-      </article>
-      <article class="tool">
-        <h3>Google Gemini</h3>
-        <p>Explore an AI assistant for questions, ideas and tasks.</p>
-        <a href="https://gemini.google.com/" target="_blank" rel="noopener">Visit website →</a>
-      </article>
-      <article class="tool">
-        <h3>Perplexity</h3>
-        <p>Research topics and explore answers with linked sources.</p>
-        <a href="https://www.perplexity.ai/" target="_blank" rel="noopener">Visit website →</a>
-      </article>
-      <article class="tool">
-        <h3>Hugging Face</h3>
-        <p>Discover open-source AI models and community projects.</p>
-        <a href="https://huggingface.co/" target="_blank" rel="noopener">Visit website →</a>
-      </article>
-      <article class="tool">
-        <h3>Microsoft Copilot</h3>
-        <p>Explore an AI assistant for everyday productivity.</p>
-        <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Visit website →</a>
-      </article>
-    </div>
-  </main>
+<div class="filters" id="filters">
+<button class="active" data-category="All">All Tools</button>
+<button data-category="Writing">Writing</button>
+<button data-category="Design">Design</button>
+<button data-category="Research">Research</button>
+<button data-category="Productivity">Productivity</button>
+<button data-category="Coding">Coding</button>
+</div>
 
-  <footer>© 2026 AI Tools Hub. Built to help everyone discover AI.</footer>
+<main class="grid" id="tools">
 
-  <script>
-    document.getElementById("search").addEventListener("input", function () {
-      const query = this.value.toLowerCase();
-      document.querySelectorAll(".tool").forEach(function (tool) {
-        tool.style.display = tool.innerText.toLowerCase().includes(query)
-          ? "" : "none";
-      });
-    });
-  </script>
+<article class="card" data-category="Writing"><h2>ChatGPT</h2><p>AI assistant for writing, ideas, learning and everyday tasks.</p><a href="https://chatgpt.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Design"><h2>Canva AI</h2><p>Create designs, presentations and visual content with AI.</p><a href="https://www.canva.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Writing"><h2>Google Gemini</h2><p>Explore Google's AI assistant for questions and ideas.</p><a href="https://gemini.google.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Research"><h2>Perplexity</h2><p>Research questions and explore answers with sources.</p><a href="https://www.perplexity.ai/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Coding"><h2>GitHub Copilot</h2><p>AI assistance for software development and coding.</p><a href="https://github.com/features/copilot" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Writing"><h2>Microsoft Copilot</h2><p>AI help for work, questions and creative tasks.</p><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Design"><h2>Adobe Firefly</h2><p>Explore AI-powered image and creative design tools.</p><a href="https://firefly.adobe.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Writing"><h2>Grammarly</h2><p>Improve grammar, clarity and writing style.</p><a href="https://www.grammarly.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Research"><h2>Hugging Face</h2><p>Discover open-source AI models and community projects.</p><a href="https://huggingface.co/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Design"><h2>Leonardo AI</h2><p>Create AI-generated images and visual artwork.</p><a href="https://leonardo.ai/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Writing"><h2>Claude</h2><p>AI assistant for writing, analysis and problem solving.</p><a href="https://claude.ai/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Productivity"><h2>Notion AI</h2><p>Organize notes, documents and work with AI assistance.</p><a href="https://www.notion.com/product/ai" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Design"><h2>Remove.bg</h2><p>Remove image backgrounds quickly with AI.</p><a href="https://www.remove.bg/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Writing"><h2>QuillBot</h2><p>Paraphrase and improve your writing.</p><a href="https://quillbot.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Research"><h2>Elicit</h2><p>AI research assistant for exploring academic papers.</p><a href="https://elicit.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Productivity"><h2>Zapier</h2><p>Connect apps and automate everyday workflows.</p><a href="https://zapier.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Coding"><h2>Replit</h2><p>Build and explore software projects online.</p><a href="https://replit.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Design"><h2>Ideogram</h2><p>Generate creative images and designs using AI.</p><a href="https://ideogram.ai/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Productivity"><h2>Otter.ai</h2><p>AI-powered meeting transcription and notes.</p><a href="https://otter.ai/" target="_blank" rel="noopener">Visit website →</a></article>
+
+<article class="card" data-category="Writing"><h2>DeepL</h2><p>Translate text with AI-powered language tools.</p><a href="https://www.deepl.com/" target="_blank" rel="noopener">Visit website →</a></article>
+
+</main>
+
+<footer>
+<p>© 2026 AI Tools Hub. All rights reserved.</p>
+<p>Independent directory of useful AI tools. Tool names belong to their respective owners.</p>
+</footer>
+
+<script>
+const search=document.getElementById("search");
+const cards=[...document.querySelectorAll(".card")];
+const buttons=[...document.querySelectorAll(".filters button")];
+let category="All";
+
+function filterTools(){
+const query=search.value.toLowerCase();
+cards.forEach(card=>{
+const matchesText=card.innerText.toLowerCase().includes(query);
+const matchesCategory=category==="All"||card.dataset.category===category;
+card.style.display=matchesText&&matchesCategory?"block":"none";
+});
+}
+
+search.addEventListener("input",filterTools);
+buttons.forEach(button=>{
+button.addEventListener("click",()=>{
+category=button.dataset.category;
+buttons.forEach(b=>b.classList.remove("active"));
+button.classList.add("active");
+filterTools();
+});
+});
+</script>
 </body>
 </html>

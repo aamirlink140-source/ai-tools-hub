@@ -51,7 +51,18 @@ footer a{color:#70d8ff}
 <p>Explore helpful AI tools for creativity, productivity, learning and business.</p>
 <input class="search" id="search" type="search" placeholder="Search AI tools...">
 </section>
-
+<section style="max-width:900px;margin:20px auto 30px;padding:20px;text-align:center;">
+<h2>Explore the Best AI Tools in One Place</h2>
+<p style="color:#bac7db;line-height:1.8;">
+AI Tools Hub helps you discover useful artificial intelligence tools
+for writing, graphic design, research, productivity, coding and creativity.
+Explore popular AI platforms and find tools that can help you learn,
+work smarter and create amazing things.
+</p>
+</section>
+<p id="tool-count" style="text-align:center;color:#71d8ff;font-size:15px;">
+20 AI tools available
+</p>
 <div class="filters" id="filters">
 <button class="active" data-category="All">All Tools</button>
 <button data-category="Writing">Writing</button>
@@ -104,7 +115,29 @@ footer a{color:#70d8ff}
 <article class="card" data-category="Writing"><h2>DeepL</h2><p>Translate text with AI-powered language tools.</p><a href="https://www.deepl.com/" target="_blank" rel="noopener">Visit website →</a></article>
 
 </main>
+<section style="max-width:900px;margin:40px auto;padding:20px;">
+<h2 style="text-align:center;">Frequently Asked Questions</h2>
 
+<details style="padding:15px;border-bottom:1px solid #354461;">
+<summary>What is AI Tools Hub?</summary>
+<p>AI Tools Hub is a directory that helps you discover useful AI tools for different tasks.</p>
+</details>
+
+<details style="padding:15px;border-bottom:1px solid #354461;">
+<summary>Are the AI tools free to use?</summary>
+<p>Some tools offer free plans, while others require payment for certain features. Check each provider's website for current pricing.</p>
+</details>
+
+<details style="padding:15px;border-bottom:1px solid #354461;">
+<summary>How can I find an AI tool?</summary>
+<p>Use the search box or category filters to discover tools for writing, design, research, productivity and coding.</p>
+</details>
+
+<details style="padding:15px;border-bottom:1px solid #354461;">
+<summary>Does AI Tools Hub own these tools?</summary>
+<p>No. AI Tools Hub is an independent directory. Each listed tool belongs to its respective owner.</p>
+</details>
+</section>
 <footer>
 <p>© 2026 AI Tools Hub. All rights reserved.</p>
 <p>Independent directory of useful AI tools. Tool names belong to their respective owners.</p>
@@ -115,15 +148,26 @@ const search=document.getElementById("search");
 const cards=[...document.querySelectorAll(".card")];
 const buttons=[...document.querySelectorAll(".filters button")];
 let category="All";
-
 function filterTools(){
-const query=search.value.toLowerCase();
+const query=search.value.toLowerCase().trim();
+let visibleCount=0;
+
 cards.forEach(card=>{
 const matchesText=card.innerText.toLowerCase().includes(query);
 const matchesCategory=category==="All"||card.dataset.category===category;
-card.style.display=matchesText&&matchesCategory?"block":"none";
-});
+
+if(matchesText&&matchesCategory){
+card.style.display="block";
+visibleCount++;
+}else{
+card.style.display="none";
 }
+});
+
+document.getElementById("tool-count").textContent =
+visibleCount + (visibleCount===1 ? " AI tool found" : " AI tools found");
+}
+
 
 search.addEventListener("input",filterTools);
 buttons.forEach(button=>{
@@ -135,22 +179,6 @@ filterTools();
 });
 });
 </script>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const search = document.querySelector('input[type="search"], input[placeholder*="Search"], input[type="text"]');
-    const tools = document.querySelectorAll(".tool-card");
 
-    if (!search) return;
-
-    search.addEventListener("input", function () {
-        const query = search.value.toLowerCase().trim();
-
-        tools.forEach(function (tool) {
-            const text = tool.innerText.toLowerCase();
-            tool.style.display = text.includes(query) ? "" : "none";
-        });
-    });
-});
-</script>
 </body>
 </html>

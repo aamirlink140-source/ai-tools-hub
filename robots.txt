@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aamirlink140-source.github.io/ai-tools-hub/sitemap.xml

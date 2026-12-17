@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,16 +32,24 @@ nav a{color:white;text-decoration:none;margin-left:18px}
 .card h2{font-size:20px}
 .card p{color:#bac7db;line-height:1.5;min-height:48px}
 .card a{color:#6bd5ff;text-decoration:none;font-weight:bold}
+.guide{max-width:900px;margin:25px auto 35px;padding:25px;background:#111c32;border:1px solid #26344d;border-radius:12px;text-align:center}
+.guide h2{margin-top:0;color:#fff}
+.guide p{color:#bac7db;line-height:1.7}
+.guide a{color:#60a5fa;font-weight:bold;text-decoration:none}
+.guide a:hover{text-decoration:underline}
 footer{text-align:center;padding:30px;background:#111a30;color:#aab8ce}
 footer a{color:#70d8ff}
+@media(max-width:600px){
+.hero h1{font-size:36px}
+.guide{margin:25px 15px}
+}
 </style>
-</head>:<meta charset="UTF-8">
+</head>
 <body>
 <header>
 <div class="logo">✦ AI Tools Hub</div>
 <nav><a href="#tools">Explore Tools</a></nav>
 </header>
-
 <section class="hero">
 <h1>Discover the Power of AI</h1>
 <p>Explore helpful AI tools for creativity, productivity, learning and business.</p>
@@ -48,16 +57,14 @@ footer a{color:#70d8ff}
 </section>
 <section style="max-width:900px;margin:20px auto 30px;padding:20px;text-align:center;">
 <h2>Explore the Best AI Tools in One Place</h2>
-<p style="color:#bac7db;line-height:1.8;">
-AI Tools Hub helps you discover useful artificial intelligence tools
-for writing, graphic design, research, productivity, coding and creativity.
-Explore popular AI platforms and find tools that can help you learn,
-work smarter and create amazing things.
-</p>
+<p style="color:#bac7db;line-height:1.8;">AI Tools Hub helps you discover useful artificial intelligence tools for writing, graphic design, research, productivity, coding and creativity. Explore popular AI platforms and find tools that can help you learn, work smarter and create amazing things.</p>
 </section>
-<p id="tool-count" style="text-align:center;color:#71d8ff;font-size:15px;">
-20 AI tools available
-</p>
+<section class="guide">
+<h2>Latest AI Guide</h2>
+<p>Discover 10 useful free AI tools for writing, research, design, coding and productivity.</p>
+<a href="best-free-ai-tools.html">Read: Best Free AI Tools in 2026 →</a>
+</section>
+<p id="tool-count" style="text-align:center;color:#71d8ff;font-size:15px;">20 AI tools available</p>
 <div class="filters" id="filters">
 <button class="active" data-category="All">All Tools</button>
 <button data-category="Writing">Writing</button>
@@ -107,25 +114,10 @@ work smarter and create amazing things.
 <p>No. AI Tools Hub is an independent directory. Each listed tool belongs to its respective owner.</p>
 </details>
 </section>
-<section style="max-width:900px;margin:40px auto;padding:25px;background:#111c32;border:1px solid #26344d;border-radius:12px;">
-  <h2>Latest AI Guide</h2>
-  <p>Discover 10 useful free AI tools for writing, research, design, coding and productivity.</p>
-  <a href="best-free-ai-tools.html" style="color:#60a5fa;font-weight:bold;">
-    Read: Best Free AI Tools in 2026 →
-  </a>
-</section>
 <footer>
-    <p>
-        <a href="about.html">About Us</a> |
-        <a href="contact.html">Contact Us</a> |
-        <a href="privacy.html">Privacy Policy</a> |
-        <a href="disclaimer.html">Disclaimer</a>
-    </p>
-    <p>© 2026 AI Tools Hub. All rights reserved.</p>
-    <p>
-        Independent directory of useful AI tools.
-        Tool names belong to their respective owners.
-    </p>
+<p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy.html">Privacy Policy</a> | <a href="disclaimer.html">Disclaimer</a></p>
+<p>© 2026 AI Tools Hub. All rights reserved.</p>
+<p>Independent directory of useful AI tools. Tool names belong to their respective owners.</p>
 </footer>
 <script>
 const search=document.getElementById("search");
@@ -145,8 +137,7 @@ visibleCount++;
 card.style.display="none";
 }
 });
-document.getElementById("tool-count").textContent =
-visibleCount + (visibleCount===1 ? " AI tool found" : " AI tools found");
+document.getElementById("tool-count").textContent=visibleCount+(visibleCount===1?" AI tool found":" AI tools found");
 }
 search.addEventListener("input",filterTools);
 buttons.forEach(button=>{
